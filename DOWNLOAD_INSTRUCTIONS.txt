@@ -1,0 +1,81 @@
+📦 DOWNLOAD INSTRUCTIONS FOR CONTENT CREATOR MACHINE
+================================================================
+
+You need to upload these 3 files to your Content Creator Machine:
+
+FILES TO DOWNLOAD:
+------------------
+1. index.html (Main HTML file - your sales page)
+2. css/style.css (Styling file)
+3. js/main.js (JavaScript file for interactivity)
+
+IMPORTANT NOTE:
+---------------
+All images on your page are hosted externally at:
+https://www.genspark.ai/api/files/s/[ID]
+
+These images will continue to work after you upload the HTML to your Content Creator Machine.
+You DO NOT need to download any images.
+
+
+HOW TO GET YOUR FILES:
+----------------------
+
+OPTION 1: Request Export Package (RECOMMENDED)
+-----------------------------------------------
+Ask me to show you each file's content one by one, then:
+1. Copy the content of index.html
+2. Save it as "index.html" on your computer
+3. Copy the content of css/style.css
+4. Save it as "style.css" in a folder called "css"
+5. Copy the content of js/main.js
+6. Save it as "main.js" in a folder called "js"
+
+
+OPTION 2: Use Publish Tab Export (if available)
+------------------------------------------------
+1. Go to the Publish tab
+2. Look for "Export" or "Download" button
+3. Download the complete project
+4. Extract the files
+
+
+UPLOADING TO CONTENT CREATOR MACHINE:
+--------------------------------------
+After you have the 3 files:
+
+1. Log into your Content Creator Machine dashboard
+2. Go to Pages/Funnels section
+3. Look for "Upload HTML" or "Import Page" option
+4. Upload index.html file
+5. Make sure CSS and JS files are uploaded to correct folders:
+   - css/style.css
+   - js/main.js
+6. Link the page to your Lower Back Rehab product
+7. The checkout button will already be connected to:
+   https://goddupilates.com/checkout-lower-back-rehab-1
+
+
+ALL CHECKOUT BUTTONS ALREADY CONNECTED:
+----------------------------------------
+✅ Header "Get Started" button
+✅ Hero section "Join Now" button
+✅ First CTA "GET PRE-LAUNCH ACCESS" button
+✅ After bonuses "GET PRE-LAUNCH ACCESS NOW" button
+✅ After testimonials "GET INSTANT ACCESS NOW" button
+✅ Final CTA "GET PRE-LAUNCH ACCESS NOW" button
+
+All 6 buttons point to: https://goddupilates.com/checkout-lower-back-rehab-1
+
+
+NEED HELP?
+----------
+If you need me to show you the content of each file so you can copy/paste,
+just ask: "Show me the files to copy"
+
+
+SUPPORT:
+--------
+If you have trouble uploading to Content Creator Machine,
+contact their support team and tell them you want to upload a custom HTML sales page.
+

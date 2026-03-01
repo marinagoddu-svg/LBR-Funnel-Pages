@@ -1,0 +1,90 @@
+<!-- ============================================
+     SECTION 1: HEADER + HERO
+     Background Color: #2B2D5B (Navy Primary)
+     ============================================ -->
+
+<style>
+/* Remove white space at top */
+body, html {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Make navbar FIXED at top */
+.navbar-section-1 {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 15px 0 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+    z-index: 9999 !important;
+}
+
+/* Add margin-top to hero to account for fixed navbar */
+.hero-section-1 {
+    margin-top: 80px !important;
+}
+</style>
+
+<!-- Navigation / Header -->
+<nav class="navbar navbar-section-1">
+    <div class="nav-container">
+        <div class="logo">
+            <img src="https://storage.googleapis.com/msgsndr/CvnPH9xPzUlAVAxzECic/media/66a594553c9fe0989742a6be.png" alt="Goddu Pilates">
+        </div>
+        <div class="nav-center">
+            <span class="nav-pre-launch-orange">PRE-LAUNCH</span>
+            <span class="nav-sale-white">SALE</span>
+        </div>
+        <div class="nav-right">
+            <a href="https://goddupilates.com/lower-back-rehab-checkout" class="nav-cta-btn">Get Started</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero-section hero-section-1">
+    <div class="hero-container-centered">
+        <h2 class="hero-main-title">Restore Your Lower Back Health In Just 8 weeks!</h2>
+        <p class="hero-tagline">A unique blend of Pilates and physical therapy for adults with chronic lower back pain who want to live pain‑free.</p>
+        
+        <div class="hero-content-wrapper">
+            <div class="hero-video-box">
+                <video class="hero-video-player" controls muted playsinline poster="https://storage.googleapis.com/msgsndr/CvnPH9xPzUlAVAxzECic/media/6989aa2ba41b87ff1a03cfb6.jpeg">
+                    <source src="https://storage.googleapis.com/msgsndr/CvnPH9xPzUlAVAxzECic/media/68dbe997380f78307cdb77dc.mp4" type="video/mp4">
+                </video>
+            </div>
+            
+            <div class="hero-info-sidebar">
+                <p class="program-name">8-Week Lower Back Rehabber</p>
+                
+                <div class="pre-launch-box">
+                    <p class="pre-launch-title">PRE-LAUNCH SALE!</p>
+                    <p class="pre-launch-text">Join before launch date! Get 5 additional bonuses at no extra cost. Everything is just <strong>$48 (Normally $297)</strong>.</p>
+                    <p class="expires-text">Offer Expires Soon.</p>
+                </div>
+                
+                <a href="https://goddupilates.com/lower-back-rehab-checkout" class="hero-cta-btn-green">Join Now – Pre-launch Price $48</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+// Auto-play video when user interacts with page
+document.addEventListener('DOMContentLoaded', function() {
+    const video = document.querySelector('.hero-video-player');
+    if (video) {
+        // Try to play immediately
+        video.play().catch(function() {
+            // If autoplay fails, play on first user interaction
+            document.addEventListener('click', function() {
+                video.play();
+            }, { once: true });
+        });
+    }
+});
+</script>

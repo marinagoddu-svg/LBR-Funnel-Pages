@@ -1,0 +1,188 @@
+<!-- ========================================
+     CCM CONTAINER 1: HERO SECTION
+     Background: Dark Navy (#2B2D5B)
+     ======================================== -->
+
+<style>
+/* Container 1 Specific Styles */
+.ccm-section-1 {
+    padding: 60px 0 100px;
+    margin-top: 80px;
+}
+
+.hero-container-centered {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 40px;
+    text-align: center;
+}
+
+.hero-main-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-tagline {
+    font-size: 1.5rem;
+    color: #e9ecef;
+    margin-bottom: 60px;
+    font-weight: 400;
+}
+
+.hero-content-wrapper {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+    align-items: stretch;
+    margin-top: 40px;
+}
+
+.hero-video-box {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-video-player {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 15px;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.5);
+    object-fit: cover;
+    flex-grow: 1;
+}
+
+.hero-info-sidebar {
+    background: #3d4070;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    text-align: left;
+    border-left: 5px solid #EB8664;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.program-name {
+    font-size: 1.2rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.pre-launch-box {
+    background: rgba(255, 68, 68, 0.1);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 2px solid rgba(255, 68, 68, 0.3);
+}
+
+.pre-launch-title {
+    font-size: 1.4rem;
+    color: #ff4444;
+    font-weight: 800;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.pre-launch-text {
+    font-size: 1rem;
+    color: #e9ecef;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.expires-text {
+    font-size: 1rem;
+    color: #EB8664;
+    font-weight: 600;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+.hero-cta-btn-green {
+    width: 100%;
+    background: linear-gradient(135deg, #EB8664 0%, #e56d48 100%);
+    color: white;
+    padding: 20px 40px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 25px rgba(235, 134, 100, 0.4);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.hero-cta-btn-green:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 35px rgba(235, 134, 100, 0.6);
+}
+
+@media (max-width: 768px) {
+    .hero-main-title {
+        font-size: 2rem;
+    }
+    
+    .hero-tagline {
+        font-size: 1.1rem;
+        margin-bottom: 40px;
+    }
+    
+    .hero-content-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .hero-info-sidebar {
+        padding: 25px;
+    }
+    
+    .hero-cta-btn-green {
+        padding: 16px 30px;
+        font-size: 1.1rem;
+    }
+}
+</style>
+
+<!-- Hero Section Content -->
+<div class="ccm-section-1">
+    <div class="hero-container-centered">
+        <h2 class="hero-main-title">Restore Your Lower Back Health In Just 8 weeks!</h2>
+        <p class="hero-tagline">A unique blend of Pilates and physical therapy for adults with chronic lower back pain who want to live pain‑free.</p>
+        
+        <div class="hero-content-wrapper">
+            <div class="hero-video-box">
+                <video class="hero-video-player" controls autoplay muted playsinline poster="https://storage.googleapis.com/msgsndr/CvnPH9xPzUlAVAxzECic/media/6989aa2ba41b87ff1a03cfb6.jpeg">
+                    <source src="https://storage.googleapis.com/msgsndr/CvnPH9xPzUlAVAxzECic/media/68dbe997380f78307cdb77dc.mp4" type="video/mp4">
+                </video>
+            </div>
+            
+            <div class="hero-info-sidebar">
+                <p class="program-name">8-Week Lower Back Rehabber</p>
+                
+                <div class="pre-launch-box">
+                    <p class="pre-launch-title">PRE-LAUNCH SALE!</p>
+                    <p class="pre-launch-text">Join before launch date! Get 5 additional bonuses at no extra cost. Everything is just <strong>$48 (Normally $297)</strong>.</p>
+                    <p class="expires-text">Offer Expires Soon.</p>
+                </div>
+                
+                <a href="https://goddupilates.com/lower-back-rehab-checkout" class="hero-cta-btn-green">Join Now – Pre-launch Price $48</a>
+            </div>
+        </div>
+    </div>
+</div>
